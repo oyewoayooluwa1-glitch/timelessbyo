@@ -332,17 +332,25 @@ img { background: rgba(33,31,26,0.035); }
   .filter-list button { font-size: 0.72rem; min-height: 34px; }
   .gallery { padding: 38px 0 90px; }
   .gallery figure { margin-bottom: 12px; }
-  .gallery figcaption { opacity: 1; transform: none; padding: 12px 14px; font-size: 0.7rem; }
+  .gallery figcaption {
+    opacity: 1;
+    transform: none;
+    padding: 12px 14px;
+    font-size: 0.7rem;
+  }
   .lightbox { padding: 18px; }
   .lightbox img { max-height: 78vh; }
-  .lightbox-close { top: 18px; right: 18px; width: 42px; height: 42px; }
-  /* Make Videography tile full-width on mobile */
-@media (max-width: 560px) {
-    .cat-grid .cat-card:last-child {
-        grid-column: 1 / -1;
-    }
-}
+  .lightbox-close {
+    top: 18px;
+    right: 18px;
+    width: 42px;
+    height: 42px;
+  }
 
+  /* Make the Videography tile span both columns */
+  .cat-grid .cat-card:last-child {
+    grid-column: 1 / -1;
+  }
 }
 
 
